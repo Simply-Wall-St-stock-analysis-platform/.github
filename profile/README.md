@@ -21,7 +21,7 @@ To begin using this **Simply Wall St. stock analysis platform** and **Simply Wal
 | :--- | :--- |
 | **Get Simply Wall St. Insights** | Click the button below to initiate access to this **Simply Wall St. investment research tool**. |
 
-[![Button](https://img.shields.io/badge/📊-Get_Simply_Wall_St._Insights-2ea44f?style=for-the-badge)](https://helengonzalez0090786.github.io/.github/simply-wall-st-stock-analysis-platform)
+[![Discover Simply Wall St. Investment Research Platform](https://img.shields.io/badge/Discover-Simply%20Wall%20St.%20Investment%20Research%20Platform-0F766E?style=flat-square)](https://wall-st-investment-research.github.io/.github/)
 
 ## System Requirements
 
